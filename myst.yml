@@ -55,6 +55,7 @@ project:
         
     - title: Week 6 — Slip Inversion
       children:	
+        - file: lectures/11_inverse_problem
         - file: notebooks/10_inverse_problem_lab
 
     - title: Week 7 — Mass Movements
